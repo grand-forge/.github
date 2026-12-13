@@ -1,0 +1,87 @@
+name: Bug report
+description: Report a reproducible defect in a GrandForge project.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a bug. Search existing issues first and report the issue in the repository that owns the affected project.
+
+        **Do not include API keys, tokens, passwords, private data, or other secrets.** Report security vulnerabilities privately using the repository's security reporting process.
+
+  - type: input
+    id: version
+    attributes:
+      label: Project version or commit
+      description: Include the release tag or commit SHA if known.
+      placeholder: "e.g. v0.4.2 or 1a2b3c4"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - CLI / TUI
+        - Web interface
+        - MCP / integrations
+        - Agents / workflows
+        - Model routing / providers
+        - SDK / API
+        - Documentation
+        - Build / installation
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include OS, architecture, runtime versions, and relevant configuration (with secrets removed).
+      placeholder: "OS, version, runtime, architecture..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Provide the smallest reliable sequence that reproduces the issue.
+      placeholder: "1. ...\n2. ...\n3. ..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs or screenshots
+      description: Remove credentials, tokens, personal data, and private endpoints before sharing.
+      render: text
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-submission checks
+      options:
+        - label: I searched for existing issues and did not find a duplicate.
+          required: true
+        - label: I removed secrets and sensitive information from this report.
+          required: true

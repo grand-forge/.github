@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Find the right GrandForge project
+    url: https://github.com/orgs/grand-forge/repositories
+    about: Choose the repository that owns the tool before opening an issue.
